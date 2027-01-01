@@ -15,4 +15,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/Krishnapanchal1857/Leet-Code/tree/master/0217-contains-duplicate) |
+## Linked List
+|  |
+| ------- |
+| [0876-middle-of-the-linked-list](https://github.com/Krishnapanchal1857/Leet-Code/tree/master/0876-middle-of-the-linked-list) |
+## Two Pointers
+|  |
+| ------- |
+| [0876-middle-of-the-linked-list](https://github.com/Krishnapanchal1857/Leet-Code/tree/master/0876-middle-of-the-linked-list) |
 <!---LeetCode Topics End-->
