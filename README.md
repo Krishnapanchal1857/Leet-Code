@@ -12,10 +12,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/Krishnapanchal1857/Leet-Code/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/Krishnapanchal1857/Leet-Code/tree/master/0242-valid-anagram) |
 ## Sorting
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/Krishnapanchal1857/Leet-Code/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/Krishnapanchal1857/Leet-Code/tree/master/0242-valid-anagram) |
 | [1834-single-threaded-cpu](https://github.com/Krishnapanchal1857/Leet-Code/tree/master/1834-single-threaded-cpu) |
 ## Linked List
 |  |
@@ -29,4 +31,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1834-single-threaded-cpu](https://github.com/Krishnapanchal1857/Leet-Code/tree/master/1834-single-threaded-cpu) |
+## String
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/Krishnapanchal1857/Leet-Code/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
