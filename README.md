@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0217-contains-duplicate](https://github.com/Krishnapanchal1857/Leet-Code/tree/master/0217-contains-duplicate) |
 | [1834-single-threaded-cpu](https://github.com/Krishnapanchal1857/Leet-Code/tree/master/1834-single-threaded-cpu) |
+| [1996-the-number-of-weak-characters-in-the-game](https://github.com/Krishnapanchal1857/Leet-Code/tree/master/1996-the-number-of-weak-characters-in-the-game) |
 ## Hash Table
 |  |
 | ------- |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Krishnapanchal1857/Leet-Code/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Krishnapanchal1857/Leet-Code/tree/master/0242-valid-anagram) |
 | [1834-single-threaded-cpu](https://github.com/Krishnapanchal1857/Leet-Code/tree/master/1834-single-threaded-cpu) |
+| [1996-the-number-of-weak-characters-in-the-game](https://github.com/Krishnapanchal1857/Leet-Code/tree/master/1996-the-number-of-weak-characters-in-the-game) |
 ## Linked List
 |  |
 | ------- |
@@ -37,4 +39,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/Krishnapanchal1857/Leet-Code/tree/master/0242-valid-anagram) |
+## Stack
+|  |
+| ------- |
+| [1996-the-number-of-weak-characters-in-the-game](https://github.com/Krishnapanchal1857/Leet-Code/tree/master/1996-the-number-of-weak-characters-in-the-game) |
+## Greedy
+|  |
+| ------- |
+| [1996-the-number-of-weak-characters-in-the-game](https://github.com/Krishnapanchal1857/Leet-Code/tree/master/1996-the-number-of-weak-characters-in-the-game) |
+## Monotonic Stack
+|  |
+| ------- |
+| [1996-the-number-of-weak-characters-in-the-game](https://github.com/Krishnapanchal1857/Leet-Code/tree/master/1996-the-number-of-weak-characters-in-the-game) |
 <!---LeetCode Topics End-->
